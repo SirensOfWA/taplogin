@@ -139,7 +139,8 @@ public struct SecureChannel {
         let nonce = try ChaChaPoly.Nonce(data: Self.nonceBytes(sendCounter))
         sendCounter += 1
         let box = try ChaChaPoly.seal(plaintext, using: sendKey, nonce: nonce, authenticating: associatedData)
-        return box.ciphertext + box.tag
+        // Rebase to index 0: SealedBox.ciphertext is a slice of nonce‖ciphertext‖tag.
+        return Data(box.ciphertext) + Data(box.tag)
     }
 
     public mutating func open(_ sealed: Data, associatedData: Data) throws -> Data {

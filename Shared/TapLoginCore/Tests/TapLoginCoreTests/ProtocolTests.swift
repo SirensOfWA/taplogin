@@ -168,7 +168,7 @@ final class ProtocolTests: XCTestCase {
         let (challenge, _) = server.handleHello(try client.makeHello())
         _ = try client.handleChallenge(challenge)
         var assertion = try client.makeAssertion(signature: try phoneKey.sign(try client.assertionInput()))
-        assertion.body[0] ^= 0xFF
+        assertion.body[assertion.body.startIndex] ^= 0xFF
         let (reply, _) = server.handleAssertion(assertion)
         XCTAssertEqual(reply.kind, .failure)
     }
