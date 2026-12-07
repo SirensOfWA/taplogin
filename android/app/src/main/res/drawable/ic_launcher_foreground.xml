@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A padlock with NFC waves, centred in the 72dp safe zone of a 108dp adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:pathData="M42,52 L42,44 A12,12 0 0 1 66,44 L66,52" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,52 L72,52 A4,4 0 0 1 76,56 L76,76 A4,4 0 0 1 72,80 L36,80 A4,4 0 0 1 32,76 L32,56 A4,4 0 0 1 36,52 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F4E79"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M48,60 A8,8 0 0 1 48,72 M54,57 A12,12 0 0 1 54,75 M60,54 A16,16 0 0 1 60,78" />
+</vector>

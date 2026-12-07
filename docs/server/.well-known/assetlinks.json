@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.taplogin.android",
+      "sha256_cert_fingerprints": [
+        "C3:5E:99:48:33:87:16:91:E6:74:FA:18:2E:84:13:9C:C9:5A:37:E1:1A:D7:23:F1:99:78:D3:74:FC:1E:60:21"
+      ]
+    }
+  }
+]

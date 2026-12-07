@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ABCDE12345.com.taplogin.ios"],
+        "components": [
+          { "/": "/t/*", "comment": "TapLogin NFC tag links: /t/<computerID>" }
+        ]
+      }
+    ]
+  }
+}
